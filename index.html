@@ -9,16 +9,79 @@
             justify-content: center;
             align-items: center;
             height: 100vh;
-            background-color: #f4f4f9;
+            background: linear-gradient(180deg, #87CEEB 0%, #E0F6FF 50%, #90EE90 100%);
             font-family: Arial, sans-serif;
             margin: 0;
+            overflow: hidden;
+            position: relative;
         }
+
+        /* Soles */
+        .sun {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #FFD700, #FFA500);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+
+        .sun1 { width: 80px; height: 80px; top: 10%; left: 10%; opacity: 0.8; }
+        .sun2 { width: 60px; height: 60px; top: 15%; right: 8%; opacity: 0.7; }
+        .sun3 { width: 50px; height: 50px; top: 25%; left: 20%; opacity: 0.6; }
+        .sun4 { width: 70px; height: 70px; top: 35%; right: 15%; opacity: 0.75; }
+        .sun5 { width: 55px; height: 55px; top: 5%; left: 40%; opacity: 0.65; }
+        .sun6 { width: 65px; height: 65px; top: 20%; right: 35%; opacity: 0.7; }
+        .sun7 { width: 45px; height: 45px; top: 40%; left: 5%; opacity: 0.6; }
+        .sun8 { width: 75px; height: 75px; top: 12%; left: 70%; opacity: 0.8; }
+
+        /* Palmera */
+        .palmera {
+            position: absolute;
+            bottom: 20px;
+            right: 50px;
+        }
+
+        .tronco {
+            width: 30px;
+            height: 200px;
+            background: linear-gradient(90deg, #8B4513 0%, #A0522D 50%, #8B4513 100%);
+            margin: 0 auto;
+            border-radius: 5px;
+        }
+
+        .hojas {
+            position: relative;
+            width: 200px;
+            height: 150px;
+            margin: 0 auto;
+            margin-top: -30px;
+        }
+
+        .hoja {
+            position: absolute;
+            width: 120px;
+            height: 25px;
+            background: linear-gradient(135deg, #228B22 0%, #32CD32 100%);
+            border-radius: 50%;
+            transform-origin: left center;
+        }
+
+        .hoja1 { transform: rotate(0deg) translateX(40px); top: 30px; }
+        .hoja2 { transform: rotate(45deg) translateX(40px); top: 30px; }
+        .hoja3 { transform: rotate(90deg) translateX(40px); top: 30px; }
+        .hoja4 { transform: rotate(135deg) translateX(40px); top: 30px; }
+        .hoja5 { transform: rotate(180deg) translateX(40px); top: 30px; }
+        .hoja6 { transform: rotate(225deg) translateX(40px); top: 30px; }
+        .hoja7 { transform: rotate(270deg) translateX(40px); top: 30px; }
+        .hoja8 { transform: rotate(315deg) translateX(40px); top: 30px; }
+
         .calculadora {
             background-color: #1e1e24;
             padding: 20px;
             border-radius: 15px;
             box-shadow: 0 8px 16px rgba(0,0,0,0.2);
             width: 260px;
+            position: relative;
+            z-index: 10;
         }
         #pantalla {
             width: 100%;
@@ -54,6 +117,31 @@
     </style>
 </head>
 <body>
+
+    <!-- Soles -->
+    <div class="sun sun1"></div>
+    <div class="sun sun2"></div>
+    <div class="sun sun3"></div>
+    <div class="sun sun4"></div>
+    <div class="sun sun5"></div>
+    <div class="sun sun6"></div>
+    <div class="sun sun7"></div>
+    <div class="sun sun8"></div>
+
+    <!-- Palmera -->
+    <div class="palmera">
+        <div class="tronco"></div>
+        <div class="hojas">
+            <div class="hoja hoja1"></div>
+            <div class="hoja hoja2"></div>
+            <div class="hoja hoja3"></div>
+            <div class="hoja hoja4"></div>
+            <div class="hoja hoja5"></div>
+            <div class="hoja hoja6"></div>
+            <div class="hoja hoja7"></div>
+            <div class="hoja hoja8"></div>
+        </div>
+    </div>
 
     <div class="calculadora">
         <input type="text" id="pantalla" value="0" disabled>
